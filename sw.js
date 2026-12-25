@@ -4,8 +4,8 @@
  * (themes/<tema>/precache.json, generado por tools/build_catedral.py); después sirve desde caché y actualiza
  * en segundo plano, así el juego arranca sin conexión con todo su arte. Cambiar VERSION invalida la caché.
  */
-const VERSION = "defensa-v17";
-const THEMES = ["catedral", "juguetes"];
+const VERSION = "juguetes-v18";
+const THEMES = ["juguetes"];
 
 async function precache(c, urls) {
   // En lotes y tolerando fallos sueltos: un fichero ausente no debe impedir la instalación.
